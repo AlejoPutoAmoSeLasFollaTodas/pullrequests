@@ -9,11 +9,6 @@ public class Personaje {
         this.dinero = dinero;
     }
 
-    // Nuevo método
-    public void cambiarNombre(String nuevoNombre) {
-        this.nom = nuevoNombre;
-    }
-
     public void mostrarInfo() {
         System.out.println(nom + " tiene " + dinero + "$.");
     }
@@ -22,7 +17,6 @@ public class Personaje {
         Personaje jugador = new Personaje("Trevor", 500);
         jugador.mostrarInfo();
 
-        jugador.cambiarNombre("Michael");
         jugador.mostrarInfo();
     }
 }
